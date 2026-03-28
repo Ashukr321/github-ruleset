@@ -63,8 +63,12 @@ github-ruleset/
 │   ├── usecase.md
 │   └── rule_explanation.md
 │
-└── _11_practice_scenario/
-    └── practice_project.md                       # Real-world practice case study
+├── _11_practice_scenario/
+│   └── practice_project.md                       # Real-world practice case study
+│
+└── _12_naming_conventions_and_best_practices/
+    ├── usecase.md                               # Kab follow karna hai
+    └── rule_explanation.md                       # Naming patterns & best practices
 ```
 
 ---
@@ -83,6 +87,7 @@ github-ruleset/
 | 08 | **Require Status Checks** | CI/CD tests pass hone chahiye merge se pehle | 🔴 High |
 | 09 | **Block Force Pushes** | `git push --force` ko block karo | 🔴 High |
 | 10 | **Require Code Scanning** | Security vulnerabilities check honi chahiye | 🟡 Medium |
+| 12 | **Naming Conventions & Best Practices** | Rulesets ko properly name karo aur best practices follow karo | 🟢 Essential |
 
 ---
 
@@ -91,6 +96,7 @@ github-ruleset/
 1. **Har folder** mein jaao aur `usecase.md` padho — ye batayega **kab** ye rule use karna chahiye
 2. **`rule_explanation.md`** padho — ye batayega rule **kaise kaam karta hai** aur **kaise set karna hai**
 3. **`_11_practice_scenario/`** folder mein jaao — wahan ek **real-world project case study** hai jismein 5 developers ki team mein rulesets kaise apply hote hain
+4. **`_12_naming_conventions_and_best_practices/`** mein jaao — wahan naming patterns aur team-size based templates milenge
 
 ---
 
