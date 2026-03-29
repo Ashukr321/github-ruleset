@@ -23,6 +23,9 @@ github-ruleset/
 │
 ├── README.md                                    # Main documentation (ye file)
 │
+├── _00_introduction/
+│   └── intro.md                                 # Ruleset kya hai aur kyun zaruri hai
+│
 ├── _01_restrict_creations/
 │   ├── usecase.md                               # Kab use karna hai
 │   └── rule_explanation.md                       # Rule ki detail explanation
@@ -66,9 +69,12 @@ github-ruleset/
 ├── _11_practice_scenario/
 │   └── practice_project.md                       # Real-world practice case study
 │
-└── _12_naming_conventions_and_best_practices/
-    ├── usecase.md                               # Kab follow karna hai
-    └── rule_explanation.md                       # Naming patterns & best practices
+├── _12_naming_conventions_and_best_practices/
+│   ├── usecase.md                               # Kab follow karna hai
+│   └── rule_explanation.md                       # Naming patterns & best practices
+│
+└── _13_bypass_master/
+    └── bypass_explanation.md                     # Bypass list and options detail
 ```
 
 ---
@@ -77,6 +83,7 @@ github-ruleset/
 
 | # | Rule Name | Kya Karta Hai | Priority |
 |---|-----------|---------------|----------|
+| 00 | **Introduction** | Ruleset kya hai aur kyun zaruri hai | 🟢 Essential |
 | 01 | **Restrict Creations** | Sirf authorized log hi new branch bana sakte hain | 🟡 Medium |
 | 02 | **Restrict Updates** | Sirf kuch log hi branch mein code push kar sakte hain | 🟡 Medium |
 | 03 | **Restrict Deletions** | Koi bhi important branch delete nahi kar sakta | 🔴 High |
@@ -88,15 +95,18 @@ github-ruleset/
 | 09 | **Block Force Pushes** | `git push --force` ko block karo | 🔴 High |
 | 10 | **Require Code Scanning** | Security vulnerabilities check honi chahiye | 🟡 Medium |
 | 12 | **Naming Conventions & Best Practices** | Rulesets ko properly name karo aur best practices follow karo | 🟢 Essential |
+| 13 | **Bypass Master** | Bypass list aur unke actual meanings ki deep dive | 🔴 High |
 
 ---
 
 ## 🎯 Kaise Use Karein Ye Repository?
 
-1. **Har folder** mein jaao aur `usecase.md` padho — ye batayega **kab** ye rule use karna chahiye
-2. **`rule_explanation.md`** padho — ye batayega rule **kaise kaam karta hai** aur **kaise set karna hai**
-3. **`_11_practice_scenario/`** folder mein jaao — wahan ek **real-world project case study** hai jismein 5 developers ki team mein rulesets kaise apply hote hain
-4. **`_12_naming_conventions_and_best_practices/`** mein jaao — wahan naming patterns aur team-size based templates milenge
+1. **`_00_introduction/`** se shuru karein — ye batayega ruleset kya hai aur humein ise kyun samajhna chahiye.
+2. **Har folder** mein jaao aur `usecase.md` padho — ye batayega **kab** ye rule use karna chahiye.
+3. **`rule_explanation.md`** padho — ye batayega rule **kaise kaam karta hai** aur **kaise set karna hai**.
+4. **`_11_practice_scenario/`** folder mein jaao — wahan ek **real-world project case study** hai jismein 5 developers ki team mein rulesets kaise apply hote hain.
+5. **`_12_naming_conventions_and_best_practices/`** mein jaao — wahan naming patterns aur team-size based templates milenge.
+6. **`_13_bypass_master/`** ko check karein — taaki aap samajh sakein ki bypass list mein kin options ka kya matlab hai.
 
 ---
 
